@@ -16,7 +16,8 @@ export class ExpenseService {
     if (!filter) {
       return [...this.expenses];
     }
-    return this.expenses.filter((e) => e.category === filter);
+    // Make comparison case-insensitive by converting to lowercase
+    return this.expenses.filter((e) => e.category.toLowerCase() === filter?.toLowerCase());
   }
 
   add(input: {
