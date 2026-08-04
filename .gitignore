@@ -1,15 +1,50 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+# Dependencies
+node_modules/
+jspm_packages/
 
-# Compiled output
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime / caches
+.npm/
+.eslintcache
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Compiled / build output
 /dist
 /tmp
 /out-tsc
 /bazel-out
+/build
+*.tsbuildinfo
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
+# Angular
+/.angular
+/.angular/cache
+
+# Test / coverage
+/coverage
+*.lcov
+.nyc_output/
+/libpeerconnection.log
+testem.log
+/typings
+/connect.lock
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
 
 # IDEs and editors
 .idea/
@@ -19,24 +54,25 @@ yarn-error.log
 *.launch
 .settings/
 *.sublime-workspace
+*.swp
+*.swo
+*~
 
 # Visual Studio Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-.history/*
+.vscode/
+.history/
 
-# Miscellaneous
-/.angular/cache
+# Sass
 .sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
+
+# Optional REPL / tooling
+.node_repl_history
+.cache/
+.parcel-cache/
+.turbo/
+.nx/cache
 
 # System files
 .DS_Store
 Thumbs.db
+Desktop.ini
