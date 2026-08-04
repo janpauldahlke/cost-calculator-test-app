@@ -12,13 +12,11 @@ export class ExpenseService {
   }
 
   list(categoryFilter?: string): Expense[] {
-    const filter = categoryFilter?.trim().toLowerCase();
+    const filter = categoryFilter?.trim();
     if (!filter) {
       return [...this.expenses];
     }
-    return this.expenses.filter(
-      (e) => e.category.toLowerCase() === filter
-    );
+    return this.expenses.filter((e) => e.category === filter);
   }
 
   add(input: {
@@ -50,7 +48,6 @@ export class ExpenseService {
 
   delete(id: string): void {
     this.expenses = this.expenses.filter((e) => e.id !== id);
-    this.save();
   }
 
   summary(categoryFilter?: string): ExpenseSummary {
@@ -60,8 +57,7 @@ export class ExpenseService {
 
     for (const expense of items) {
       grandTotal += expense.amount;
-      byCategory[expense.category] =
-        (byCategory[expense.category] ?? 0) + expense.amount;
+      byCategory[expense.category] = expense.amount;
     }
 
     return { grandTotal, byCategory };

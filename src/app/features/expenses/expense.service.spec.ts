@@ -84,4 +84,16 @@ describe('ExpenseService', () => {
     expect(fresh.list()[0].amount).toBe(42);
     expect(reloaded).toBeTruthy();
   });
+
+  it('persists deletions across a fresh service instance', () => {
+    const first = service.add({ amount: 10, category: 'Food' });
+    const second = service.add({ amount: 20, category: 'Rent' });
+
+    service.delete(first.id);
+
+    const fresh = new ExpenseService();
+    const list = fresh.list();
+    expect(list.length).toBe(1);
+    expect(list[0].id).toBe(second.id);
+  });
 });
