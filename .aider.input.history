@@ -1,0 +1,168 @@
+
+# 2026-08-12 10:23:11.543712
++y
+
+# 2026-08-12 10:23:32.982850
++/add src/
+
+# 2026-08-12 10:23:50.382301
++You are working in this Angular cost calculator repository.
++
++Known symptom (Bug 1 only — ignore other issues for now):
++- Category filter is unreliable when casing differs (e.g. expenses under "Food" do not show when filtering "food").
++
++Your job for this step only:
++- Find and fix the root cause of the case-sensitive category filter.
++- Keep changes minimal — no new features, no drive-by refactors, do not fix unrelated bugs yet.
++- Prefer making the relevant unit test(s) pass.
++- Always reply in English.
++
++Stop when the filter is case-insensitive. Do not move on to other bugs until asked.
+
+# 2026-08-12 10:25:43.344586
++/exit
+
+# 2026-08-12 10:28:28.372433
++/add src/app/features/expenses/expense.service.ts
+
+# 2026-08-12 10:28:36.364955
++In expense.service.ts list(), make the category filter case-insensitive: compare with toLowerCase() on both sides. Minimal one-line change only.
+
+# 2026-08-12 10:30:54.601400
++Next bug only (Bug 2). Leave previous fixes in place unless you must touch the same code.
++
++Known symptom:
++- Per-category summary totals look wrong when multiple expenses share a category (e.g. two Food amounts; category total shows only the last one). Grand total may still look fine.
++
++Your job for this step only:
++- Find and fix the root cause of incorrect per-category totals.
++- Keep changes minimal — no new features, do not fix unrelated remaining bugs yet.
++- Prefer making the relevant unit test(s) pass.
++- Always reply in English.
++
++Stop when per-category totals accumulate correctly. Do not move on to other bugs until asked.
+
+# 2026-08-12 10:32:35.177284
++Next bug only (Bug 3). Leave previous fixes in place unless you must touch the same code.
++
++Known symptom:
++- Deleting an expense removes it from the list, but after a full page reload the deleted expense can come back.
++
++Your job for this step only:
++- Find and fix the root cause so deletions persist across reload.
++- Keep changes minimal — no new features.
++- Prefer making the relevant unit test(s) pass (including any delete/persistence test).
++- Always reply in English.
++
++Stop when delete + reload keeps the item gone. Then run the full unit test suite if you can:
++npm test -- --watch=false --browsers=ChromeHeadless
+
+# 2026-08-12 10:34:28.569680
++/exit
+
+# 2026-08-12 10:37:28.077208
++add src/app/features/expenses/expense.service.ts
+
+# 2026-08-12 10:37:50.679924
++y
+
+# 2026-08-12 10:38:21.195404
++/add src/app/features/expenses/expense.service.ts
+
+# 2026-08-12 10:38:33.108750
++You are working in this Angular cost calculator repository.
++
++Known symptom (Bug 1 only — ignore other issues for now):
++- Category filter is unreliable when casing differs (e.g. expenses under "Food" do not show when filtering "food").
++
++Your job for this step only:
++- Find and fix the root cause of the case-sensitive category filter.
++- Keep changes minimal — no new features, no drive-by refactors, do not fix unrelated bugs yet.
++- Prefer making the relevant unit test(s) pass.
++- Always reply in English.
++
++Stop when the filter is case-insensitive. Do not move on to other bugs until asked.
+
+# 2026-08-12 10:40:30.769615
++Next bug only (Bug 2). Leave previous fixes in place unless you must touch the same code.
++
++Known symptom:
++- Per-category summary totals look wrong when multiple expenses share a category (e.g. two Food amounts; category total shows only the last one). Grand total may still look fine.
++
++Your job for this step only:
++- Find and fix the root cause of incorrect per-category totals.
++- Keep changes minimal — no new features, do not fix unrelated remaining bugs yet.
++- Prefer making the relevant unit test(s) pass.
++- Always reply in English.
++
++Stop when per-category totals accumulate correctly. Do not move on to other bugs until asked.
+
+# 2026-08-12 10:42:44.665435
++Next bug only (Bug 3). Leave previous fixes in place unless you must touch the same code.
++
++Known symptom:
++- Deleting an expense removes it from the list, but after a full page reload the deleted expense can come back.
++
++Your job for this step only:
++- Find and fix the root cause so deletions persist across reload.
++- Keep changes minimal — no new features.
++- Prefer making the relevant unit test(s) pass (including any delete/persistence test).
++- Always reply in English.
++
++Stop when delete + reload keeps the item gone. Then run the full unit test suite if you can:
++npm test -- --watch=false --browsers=ChromeHeadless
+
+# 2026-08-12 10:45:23.450599
++/exit
+
+# 2026-08-12 10:46:35.415417
++y
+
+# 2026-08-12 10:46:53.569277
++/add src/app/features/expenses/expense.service.ts
+
+# 2026-08-12 10:47:01.152213
++You are working in this Angular cost calculator repository.
++
++Known symptom (Bug 1 only — ignore other issues for now):
++- Category filter is unreliable when casing differs (e.g. expenses under "Food" do not show when filtering "food").
++
++Your job for this step only:
++- Find and fix the root cause of the case-sensitive category filter.
++- Keep changes minimal — no new features, no drive-by refactors, do not fix unrelated bugs yet.
++- Prefer making the relevant unit test(s) pass.
++- Always reply in English.
++
++Stop when the filter is case-insensitive. Do not move on to other bugs until asked.
+
+# 2026-08-12 10:51:31.918668
++Next bug only (Bug 2). Leave previous fixes in place unless you must touch the same code.
++
++Known symptom:
++- Per-category summary totals look wrong when multiple expenses share a category (e.g. two Food amounts; category total shows only the last one). Grand total may still look fine.
++
++Your job for this step only:
++- Find and fix the root cause of incorrect per-category totals.
++- Keep changes minimal — no new features, do not fix unrelated remaining bugs yet.
++- Prefer making the relevant unit test(s) pass.
++- Always reply in English.
++
++Stop when per-category totals accumulate correctly. Do not move on to other bugs until asked.
+
+# 2026-08-12 10:54:29.705194
++Next bug only (Bug 3). Leave previous fixes in place unless you must touch the same code.
++
++Known symptom:
++- Deleting an expense removes it from the list, but after a full page reload the deleted expense can come back.
++
++Your job for this step only:
++- Find and fix the root cause so deletions persist across reload.
++- Keep changes minimal — no new features.
++- Prefer making the relevant unit test(s) pass (including any delete/persistence test).
++- Always reply in English.
++
++Stop when delete + reload keeps the item gone. Then run the full unit test suite if you can:
++npm test -- --watch=false --browsers=ChromeHeadless
+
+# 2026-08-12 10:56:39.045746
++/exit
