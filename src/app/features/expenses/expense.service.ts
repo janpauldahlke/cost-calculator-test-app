@@ -48,6 +48,7 @@ export class ExpenseService {
 
   delete(id: string): void {
     this.expenses = this.expenses.filter((e) => e.id !== id);
+    this.save();
   }
 
   summary(categoryFilter?: string): ExpenseSummary {
