@@ -58,7 +58,7 @@ export class ExpenseService {
 
     for (const expense of items) {
       grandTotal += expense.amount;
-      byCategory[expense.category] = expense.amount;
+          byCategory[expense.category] = (byCategory[expense.category] || 0) + expense.amount;
     }
 
     return { grandTotal, byCategory };
