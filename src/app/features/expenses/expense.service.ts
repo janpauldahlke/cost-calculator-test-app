@@ -12,11 +12,11 @@ export class ExpenseService {
   }
 
   list(categoryFilter?: string): Expense[] {
-    const filter = categoryFilter?.trim();
+    const filter = categoryFilter?.trim().toLowerCase();
     if (!filter) {
       return [...this.expenses];
     }
-    return this.expenses.filter((e) => e.category === filter);
+    return this.expenses.filter((e) => e.category.toLowerCase() === filter);
   }
 
   add(input: {
